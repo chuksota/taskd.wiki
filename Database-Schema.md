@@ -6,6 +6,7 @@
 | email          | string(100)   | NOT NULL, unique |
 | hashedPassword | string.binary | NOT NULL         |
 
+* Users have many Lists
 
 # Lists
 | Lists       | data type  | details                          |
@@ -15,6 +16,9 @@
 | dueDate     | date       |                                  |
 | userId      | integer    | FK references: Users.id NOT NULL |
 | completed   | boolean    | default = false                  |
+
+* Lists belongs to Users
+* Lists have many Tasks
 
 # Tasks
 | Tasks       | data type   | details                          |
@@ -26,3 +30,4 @@
 | completed   | boolean     | default = false                  |
 | listId      | integer     | FK references: Lists.id NOT NULL |
 
+* Tasks belongs to Lists
