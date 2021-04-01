@@ -14,3 +14,5 @@ This page displays the signup form
 ### `/`
 This page displays a navigation bar with login, signup, and demo buttons. It displays a short description of the website.
 
+### `/homepage`
+this page displays
