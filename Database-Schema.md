@@ -1,4 +1,5 @@
 ![Alt text](./images/database-schema.png)
+![Alt text](relative/images/database-schema.jpg?raw=true "Title")
 
  # Users 
 | column name    | data type     | details          |
