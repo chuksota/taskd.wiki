@@ -22,7 +22,7 @@
 
 ## Demo User
 * As a potential user, I want to be able to click on a demo user button so that I can test the site's functionality. 
-  * When I'm on the `/sign-up` or `log-in` pages, I should be able to click on a conveniently placed Demo User button that allows me to test the site's functionality without creating an account. 
+  * When I'm on the `/sign-up` or `/log-in` pages, I should be able to click on a conveniently placed Demo User button that allows me to test the site's functionality without creating an account. 
 
 ## Log Out
 * As a logged in user, I want to be able to log out via a conveniently placed log out button so that I can protect the information housed on my account. 
@@ -31,7 +31,7 @@
 
 ## Tasks
 * As a logged in user:
-  * When I'm on `/homepage/:id`:
+  * When I'm on `/homepage/`:
     * I would like  to be able to create a new task.
     * I would like to be view all of my created tasks.
     * I would like to be able to delete any task I no longer want.
@@ -39,7 +39,7 @@
   
 ## Lists
 * As a logged in user:
-  * When I'm on `/homepage/:id`:
+  * When I'm on `/homepage/`:
     * I would like  to be able to create a new list.
     * I would like to be view all of my created lists.
     * I would like to be able to delete any list I no longer want.
@@ -47,7 +47,7 @@
 
 ## List Summary 
 * As a logged in user:
-  * When I'm on `/homepage/:id`:
+  * When I'm on `/homepage/`:
     * I would like  to be able to view the time until the due date of a list.
     * I would like to be see how many tasks I have completed in a list.
     * I would like to be able view how many total tasks I have in a list.
@@ -55,7 +55,7 @@
 
 ## Search
 * As a logged in user: 
-  * When I'm on `/homepage/:id`:
+  * When I'm on `/homepage/`:
     * I would like to be able to choose if I'm searching through my lists or my tasks.
     * I would like to be able to filter out lists based on my search input. 
     * I would like to be able to filter out tasks based on my search input. 
