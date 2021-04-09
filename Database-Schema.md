@@ -1,5 +1,4 @@
-![Alt text](./images/database-schema.png)
-![Alt text](relative/images/database-schema.jpg?raw=true "Title")
+![alt text](https://github.com/chuksota/taskd/blob/main/images/database-schema.png)
 
  # Users 
 | column name    | data type     | details          |
