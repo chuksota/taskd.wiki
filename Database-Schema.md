@@ -1,4 +1,4 @@
-![plot](./images/database-schema.png)
+![Alt text](./images/database-schema.png)
 
  # Users 
 | column name    | data type     | details          |
