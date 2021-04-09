@@ -17,3 +17,9 @@ This app uses the following API routes to dynamically update the page to create 
     * `PUT /api/tasks/:id`
   * A logged in user may delete a task, without causing a refresh/redirect.
     * `DELETE /api/tasks/:id`
+
+## Search
+ * A logged in user may search for lists, displaying lists that match the search parameters.
+    * `GET /api/search/lists/:input`
+ * A logged in user may search for tasks, displaying tasks that match the search parameters.
+    * `GET /api/search/tasks/:input`
